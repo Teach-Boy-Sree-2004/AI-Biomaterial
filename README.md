@@ -1,3 +1,4 @@
+
 # AI-Enabled Prediction of Mechanical and Degradation Properties of Natural Biomaterial Composites
 
 Production-ready full-stack AI platform designed to predict mechanical strength and biodegradation properties of biopolymer composites before laboratory manufacturing.
